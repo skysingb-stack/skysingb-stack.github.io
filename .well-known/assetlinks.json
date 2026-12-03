@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.skysingb_stack.twa",
+        "sha256_cert_fingerprints": ["8D:74:38:EA:D0:39:AD:1E:9D:57:90:78:6E:F4:72:F0:5D:12:5F:46:7A:0C:3C:18:3A:7D:BF:AB:04:D8:F2:57"]
+      }
+    }]
