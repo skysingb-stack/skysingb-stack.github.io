@@ -5,4 +5,12 @@
         "package_name": "io.github.skysingb_stack.twa",
         "sha256_cert_fingerprints": ["8D:74:38:EA:D0:39:AD:1E:9D:57:90:78:6E:F4:72:F0:5D:12:5F:46:7A:0C:3C:18:3A:7D:BF:AB:04:D8:F2:57"]
       }
+    },
+    {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.skysingb_stack.sitevisit",
+        "sha256_cert_fingerprints": ["19:69:A5:B9:62:0A:84:26:F9:1F:44:1A:0C:80:0A:87:4A:9C:76:51:93:5F:68:1A:C0:F2:B2:0B:54:24:CA:78"]
+      }
     }]
